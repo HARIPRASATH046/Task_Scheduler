@@ -1,0 +1,6 @@
+*.class
+logs.txt
+*.log
+.idea/
+.vscode/
+.DS_Store
